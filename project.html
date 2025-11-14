@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Velora Luxe | Fashion E-Commerce Portal</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{
+  background:radial-gradient(circle at top,#0b0f2e,#1b103a,#24194a);
+  color:#fff;min-height:100vh;padding-bottom:80px;
+}
+header{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(8px);
+  display:flex;justify-content:space-between;align-items:center;
+  padding:15px 50px;position:sticky;top:0;z-index:10;
+  box-shadow:0 0 10px rgba(168,199,255,0.2);
+}
+header h1{font-size:28px;color:#b5c7ff;text-shadow:0 0 6px #6d67e4;}
+nav a{margin:0 15px;text-decoration:none;color:#e0e0ff;font-weight:500;transition:.3s;}
+nav a:hover{color:#b5c7ff;}
+main{padding:50px;}
+section{margin-bottom:70px;}
+.hero{
+  text-align:center;padding:100px 20px;
+  background:linear-gradient(120deg,#1a237e,#4a148c);
+  border-radius:20px;box-shadow:0 0 25px rgba(155,155,255,0.25);
+}
+.hero h2{font-size:42px;margin-bottom:15px;}
+.hero p{color:#ccc;font-size:18px;}
+.products{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;margin-top:20px;
+}
+.card{
+  background:rgba(255,255,255,0.08);
+  border-radius:18px;padding:18px;text-align:center;
+  transition:transform .3s,background .3s;
+}
+.card:hover{transform:translateY(-8px);background:rgba(255,255,255,0.15);}
+.card img{width:100%;border-radius:12px;margin-bottom:12px;height:270px;object-fit:cover;}
+.card h3{color:#b5c7ff;margin-bottom:5px;}
+button{
+  background:#6d67e4;border:none;color:#fff;padding:10px 15px;
+  border-radius:10px;cursor:pointer;transition:.3s;
+}
+button:hover{background:#b5c7ff;color:#000;}
+form{
+  background:rgba(255,255,255,0.08);padding:30px;border-radius:15px;
+  width:100%;max-width:400px;margin:0 auto;color:#ddd;
+}
+form input,textarea{
+  width:100%;margin:10px 0;padding:10px;border:none;
+  border-radius:8px;outline:none;background:rgba(255,255,255,0.2);color:#fff;
+}
+footer{
+  position:fixed;bottom:0;width:100%;text-align:center;
+  background:rgba(255,255,255,0.08);padding:10px;color:#ccc;
+}
+h2{text-align:center;color:#b5c7ff;}
+</style>
+</head>
+<body>
+<header>
+  <h1>Velora Luxe</h1>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#register">Register</a>
+    <a href="#contact">Contact</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <h2>Where Elegance Meets the Cosmos ✨</h2>
+  <p>Step into a world of celestial couture — designed for dreamers and doers alike.</p>
+</section>
+
+<section id="products">
+  <h2>✨ Featured Collection ✨</h2><br>
+  <div class="products">
+
+    <div class="card">
+      <img src="https://i.pinimg.com/originals/fa/90/ed/fa90ed5d1a60b4972e324f8f7089e2f8.jpg" alt="Galaxy Gown">
+      <h3>Galaxy Gown</h3><p>₹2499</p><button>Add to Wishlist</button>
+    </div>
+
+    <div class="card">
+      <img src="https://orsga.in/cdn/shop/files/9281GoldRed-1_600x.jpg?v=1717759740" alt="Orion Watch">
+      <h3>Orion Watch</h3><p>₹2199</p><button>Add to Wishlist</button>
+    </div>
+
+    <div class="card">
+      <img src="https://static.wixstatic.com/media/12dfc3_e478f36376c94439af30e48430866528~mv2.jpg/v1/fill/w_480,h_720,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/12dfc3_e478f36376c94439af30e48430866528~mv2.jpg" alt="Nebula Dress">
+      <h3>Nebula Dress</h3><p>₹2799</p><button>Add to Wishlist</button>
+    </div>
+
+    <div class="card">
+      <img src="https://i.etsystatic.com/25642875/r/il/f5bc97/3607861170/il_570xN.3607861170_mkqb.jpg" alt="Cosmic Hoodie">
+      <h3>Cosmic Hoodie</h3><p>₹1499</p><button>Add to Wishlist</button>
+    </div>
+
+    <div class="card">
+      <img src="https://maishalifestyle.com/cdn/shop/files/1_d8748c46-e739-4112-8738-6dd3dc0f87f5.jpg?v=1755594196&width=720" alt="Midnight Bag">
+      <h3>Midnight Bag</h3><p>₹999</p><button>Add to Wishlist</button>
+    </div>
+
+    <div class="card">
+      <img src="https://di2ponv0v5otw.cloudfront.net/posts/2024/04/04/660ef9c0ef1ef7a51a994d0e/m_660efa9983cbec6616997c3d.jpeg" alt="Stardust Heels">
+      <h3>Stardust Heels</h3><p>₹1899</p><button>Add to Wishlist</button>
+    </div>
+
+    <div class="card">
+      <img src="https://media-assets.grailed.com/prd/listing/temp/516ef0739e504455bff900fb975e466d" alt="Aurora Scarf">
+      <h3>Aurora Scarf</h3><p>₹799</p><button>Add to Wishlist</button>
+    </div>
+
+    <div class="card">
+      <img src="https://katemiddletonstyle.org/wp-content/uploads/2015/09/hobbs-celeste-coat-chestnut-brown.jpeg" alt="Celeste Coat">
+      <h3>Celeste Coat</h3><p>₹2599</p><button>Add to Wishlist</button>
+    </div>
+
+  </div>
+</section>
+
+<section id="register">
+  <h2>Register / Login</h2><br>
+  <form onsubmit="return validateForm()">
+    <label>Full Name</label>
+    <input type="text" id="name" placeholder="Your Name" />
+    <label>Email</label>
+    <input type="email" id="email" placeholder="you@example.com" />
+    <label>Password</label>
+    <input type="password" id="password" placeholder="••••••" />
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2><br>
+  <form>
+    <input type="text" placeholder="Your Name" />
+    <input type="email" placeholder="Your Email" />
+    <textarea placeholder="Your Message"></textarea>
+    <button>Send Message</button>
+  </form>
+</section>
+
+<section id="about">
+  <h2>About Velora Luxe</h2>
+  <p style="text-align:center;max-width:800px;margin:20px auto;color:#ddd;">
+    Velora Luxe is an aesthetic fashion destination that brings cosmic charm into modern couture.
+    Inspired by the galaxies, our collection blends deep celestial hues with graceful silhouettes for timeless elegance.
+  </p>
+</section>
+</main>
+
+<footer>© 2025 Velora Luxe | Designed with 💙 Cosmic Aesthetics</footer>
+
+<script>
+function validateForm(){
+  const n=document.getElementById("name").value.trim();
+  const e=document.getElementById("email").value.trim();
+  const p=document.getElementById("password").value.trim();
+  if(n==""||e==""||p==""){alert("Please fill all fields.");return false;}
+  if(!e.includes("@")){alert("Enter a valid email.");return false;}
+  if(p.length<6){alert("Password must be at least 6 characters.");return false;}
+  alert("Registration successful!");
+  return true;
+}
+</script>
+</body>
+</html>
